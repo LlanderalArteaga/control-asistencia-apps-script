@@ -1,5 +1,6 @@
 ﻿# Control de asistencia
-App Script: https://script.google.com/macros/s/AKfycbynApgrHEVj0ZfrTYovWCKmKz1DINWRQlFfXrQ29ymg_Qy_Z8j-WB22ywwCJRa_wLpJ/exec
+#App Script: https://script.google.com/macros/s/AKfycbynApgrHEVj0ZfrTYovWCKmKz1DINWRQlFfXrQ29ymg_Qy_Z8j-WB22ywwCJRa_wLpJ/exec
+
 Web App móvil para 30 participantes y 10 sesiones semanales. Google Sheets almacena los datos y Google Apps Script ejecuta el backend.
 
 ## Archivos y responsabilidades
